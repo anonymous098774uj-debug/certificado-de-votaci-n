@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Validación de Credenciales Escolares</title>
+    <title>Validación de Certificado de Votación</title>
     <style>
         :root {
             --azul-oscuro: #0b5ed7;
@@ -168,23 +168,6 @@
             background-color: var(--azul-header);
         }
 
-        .btn-secundario {
-            width: 100%;
-            background-color: #64748b;
-            color: white;
-            border: none;
-            padding: 12px;
-            font-size: 0.95rem;
-            font-weight: 600;
-            border-radius: 8px;
-            cursor: pointer;
-            margin-top: 15px;
-        }
-
-        .btn-secundario:hover {
-            background-color: #475569;
-        }
-
         .mensaje-error {
             color: #dc2626;
             font-size: 0.85rem;
@@ -258,13 +241,13 @@
 
 <div class="contenedor-app">
     <div class="encabezado">
-        <h1>Validación de Certificados de Votación</h1>
+        <h1>Validación de Certicado de Votación</h1>
         <p>Consejo Nacional Electoral</p>
     </div>
 
     <div id="vista-inicio">
         <div class="instruccion">
-            Va a verificar el certificado de votación  N.º <strong>20268491</strong>. 
+            Va verificar el certificado de votación N.º <strong>20268491</strong>. 
             <strong>3.</strong> Resuelva la verificación de seguridad y presione <strong>Verificar Certificado</strong>.
         </div>
 
@@ -286,7 +269,7 @@
                 </div>
             </div>
 
-            <button type="button" class="btn-principal" onclick="verificarCertificado()">
+             <button type="button" class="btn-principal" onclick="verificarCertificado()">
                 Verificar Certificado
             </button>
 
@@ -378,7 +361,7 @@
         document.getElementById("errorCaptcha").style.display = "none";
     }
 
-    function verificarCredencial() {
+    function verificarCertificado() {
         const ingresado = document.getElementById("inputCaptcha").value.trim().toLowerCase();
         const mensajeError = document.getElementById("errorCaptcha");
 
@@ -393,7 +376,7 @@
 
     document.getElementById("inputCaptcha").addEventListener("keypress", function(evento) {
         if (evento.key === "Enter") {
-            verificarCredencial();
+            verificarCertificado();
         }
     });
 
